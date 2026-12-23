@@ -7,3 +7,6 @@ After a couple of weeks of study, I have finally managed to install one app (lin
 on the cluster. This is a huge milestone!
 
 I have used the monorepo system of fluxcd.
+
+At 13:06 I have been trying to add persistenstorage to linkding.
+A lot of tinkering. But I am close!
