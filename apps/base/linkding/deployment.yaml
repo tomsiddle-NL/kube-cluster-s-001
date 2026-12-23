@@ -17,10 +17,23 @@ spec:
           image: sissbruecker/linkding:1.47.0
           ports:
             - containerPort: 9090
+
+# copied from Mischa:
           volumeMounts:
-            - mountPath: /etc/linkding/data
-              name: linkding-data
+            - name: linkding-data           # it matters!!!
+              mountPath: /etc/linkding/data
       volumes:
         - name: linkding-data
-          persistenVolumeClaim:
+          persistentVolumeClaim:
             claimName: linkding-data-pvc
+
+
+# Added myself:
+
+#          volumeMounts:
+#            - mountPath: /etc/linkding/data
+#              name: linkding-data
+#      volumes:
+#        - name: linkding-data
+#          persistenVolumeClaim:
+#            claimName: linkding-data-pvc
