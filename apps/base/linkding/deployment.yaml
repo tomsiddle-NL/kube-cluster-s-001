@@ -19,21 +19,21 @@ spec:
             - containerPort: 9090
 
 # copied from Mischa:
-          volumeMounts:
-            - name: linkding-data           # it matters!!!
-              mountPath: /etc/linkding/data
-      volumes:
-        - name: linkding-data
-          persistentVolumeClaim:
-            claimName: linkding-data-pvc
+#          volumeMounts:
+#            - name: linkding-data           # it matters!!! DOES IT REALLY???
+#              mountPath: /etc/linkding/data
+#      volumes:
+#        - name: linkding-data
+#          persistentVolumeClaim:
+#            claimName: linkding-data-pvc
 
 
 # Added myself:
 
-#          volumeMounts:
-#            - mountPath: /etc/linkding/data
-#              name: linkding-data
-#      volumes:
-#        - name: linkding-data
-#          persistenVolumeClaim:
-#            claimName: linkding-data-pvc
+          volumeMounts:
+            - mountPath: /etc/linkding/data
+              name: linkding-data
+      volumes:
+        - name: linkding-data
+          persistentVolumeClaim:            # spelling matter!!!
+            claimName: linkding-data-pvc
