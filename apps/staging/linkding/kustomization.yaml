@@ -3,4 +3,5 @@ kind: Kustomization
 namespace: linkding
 resources:
   - ../../base/linkding/
+  - apps/staging/linkding/cloudflare.yaml
 
